@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local environment/config
+.env
+.env.*
+
+# Build/package output
+build/
+dist/
+*.egg-info/
+
+# Whisper/model/cache artifacts
+*.pt
+models/
+.cache/
+
+# Generated transcripts/output folders
+transcripts/
+outputs/
+output/
+*.srt
+*.vtt
+
+# Local media inputs
+*.mp4
+*.m4a
+*.mp3
+*.wav
+*.webm
+*.ogg
+*.flac
+
+# macOS
+.DS_Store
